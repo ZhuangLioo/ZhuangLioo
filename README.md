@@ -24,7 +24,7 @@ Browser-based invoice health-check tool for Australian small businesses.
 Built from a real business need: overdue detection, duplicate flagging, ABN validation, GST checks.  
 `React` `TypeScript` `Vite` · [Live demo](https://invoicepulseau.netlify.app/)
 
-### [Business Process Automation Toolkit (BPAT)](https://github.com/ZhuangLioo/Business-Process-Automation-Toolkit-BPAT-)
+### [Business Process Automation Toolkit (BPAT)](https://github.com/ZhuangLioo/business-process-automation-toolkit)
 Python toolkit for procurement cost analysis, data cleaning, and operational reporting.  
 Developed to replace manual Excel workflows at an industrial manufacturing business.  
 `Python`
