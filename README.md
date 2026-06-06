@@ -1,60 +1,41 @@
 # Alvin (Zhuang) Li
 
-Business systems, data quality, and product tooling in Greater Sydney, Australia.
+Business Analyst with a software engineering background · Greater Sydney, Australia  
+Currently: Business Systems & Data Analyst Intern @ LifeX Finance
 
-I build practical tools that turn messy operational data into clearer workflows, with a focus on business analysis, lightweight automation, and testable product execution.
+I work at the intersection of business analysis and technical delivery —
+identifying system and data issues, translating them into requirements,
+and building practical tools to close the gap.
 
-## Current Focus
+---
 
-- ICT business and systems analysis
-- Data quality rules, CSV workflows, and operational reporting
-- React / TypeScript portfolio apps for finance and small-business workflows
-- Python automation for routine business processes
-- Unity multiplayer prototyping as a side project
+## Skills
 
-## Featured Project
+**BA & Systems:** Requirements analysis · UAT · Defect reporting · Process documentation · Workflow analysis · Business rules · Stakeholder communication  
+**Data & Reporting:** SQL · CRM data analysis · Dashboard reporting · Power BI · Excel  
+**Technical:** Python · React · TypeScript · Java · RESTful APIs · GitHub · Agile/Scrum
+
+---
+
+## Projects
 
 ### [InvoicePulse AU](https://github.com/ZhuangLioo/invoicepulse-au)
+Browser-based invoice health-check tool for Australian small businesses.  
+Built from a real business need: overdue detection, duplicate flagging, ABN validation, GST checks.  
+`React` `TypeScript` `Vite` · [Live demo](https://invoicepulseau.netlify.app/)
 
-Browser-based invoice health-check and follow-up triage tool for Australian small businesses.
+### [Business Process Automation Toolkit (BPAT)](https://github.com/ZhuangLioo/Business-Process-Automation-Toolkit-BPAT-)
+Python toolkit for procurement cost analysis, data cleaning, and operational reporting.  
+Developed to replace manual Excel workflows at an industrial manufacturing business.  
+`Python`
 
-[Live prototype](https://invoicepulseau.netlify.app/) | [Repository](https://github.com/ZhuangLioo/invoicepulse-au)
+---
 
-What it demonstrates:
+## Education
 
-- CSV upload with invoice field auto-mapping
-- Overdue invoice and outstanding amount analysis
-- Duplicate invoice number detection
-- ABN checksum validation
-- GST reasonableness checks
-- Customer payment behaviour scoring
-- Ranked follow-up action list
-- Reminder email draft generation
-- CSV and Markdown exports
-- In-browser processing with no backend upload
+Master of Information Technology – Data Science · UNSW (2023–2024)  
+Bachelor of Software Engineering (Honours) · University of Sydney (2018–2023)
 
-Stack: React, TypeScript, Vite, Papa Parse, Vitest.
+---
 
-Portfolio value: business case, product requirements, user stories, data dictionary, system overview, test plan, risk register, and traceability matrix.
-
-## Other Work
-
-### [Business Process Automation Toolkit](https://github.com/ZhuangLioo/Business-Process-Automation-Toolkit-BPAT-)
-
-Python-based toolkit for routine business operations such as data cleaning, reporting, and simple workflow processing for small and medium-sized businesses.
-
-### FarmKing
-
-Private Unity / Mirror multiplayer farming and dungeon-crawler prototype. Focus areas include server-authoritative gameplay, SyncVar-driven game state, inventory, crop growth, save/load, and multiplayer synchronization.
-
-## How I Work
-
-- Start from the business problem before choosing the technical solution
-- Translate vague workflows into requirements, rules, edge cases, and tests
-- Prefer small, useful tools that can be shipped and explained clearly
-- Write documentation that connects user needs, business rules, implementation, and validation
-
-## Links
-
-- [LinkedIn](https://www.linkedin.com/in/alvin-zhuang-li-0999b0380/)
-- [InvoicePulse AU live prototype](https://invoicepulseau.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/alvin-zhuang-li-0999b0380/)
